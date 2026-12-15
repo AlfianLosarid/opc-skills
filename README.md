@@ -200,3 +200,20 @@ Given a version **MAJOR.MINOR.PATCH**:
 | PATCH | Bug fixes (backward-compatible) | 1.0.0 → 1.0.1 |
 
 Pre-release: `2.0.0-alpha.1`, `2.0.0-beta.2`, `2.0.0-rc.1`
+
+
+## Environments
+
+opc-skills operates three environments.
+
+| Env | Purpose | Deploy | Data | URL |
+|-----|---------|--------|------|-----|
+| **dev** | Day-to-day dev | On every push | Fresh seed data | dev.opc-skills.example.com |
+| **staging** | Pre-prod verification | On merge to main | Production copy (anonymized) | staging.opc-skills.example.com |
+| **production** | Live service | On tagged release | Real | opc-skills.example.com |
+
+### Promotion Flow
+`dev → staging` (auto on merge) → manual approval → `production` (on tag)
+
+### Secrets Management
+All secrets in environment variables — never hardcoded. Rotate quarterly via Vault.
