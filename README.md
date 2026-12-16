@@ -217,3 +217,10 @@ opc-skills operates three environments.
 
 ### Secrets Management
 All secrets in environment variables — never hardcoded. Rotate quarterly via Vault.
+
+
+## 🎨 Style Note
+Theme customization is supported.
+PR for UI improvement is highly welcome.
+## 📄 License
+MIT
