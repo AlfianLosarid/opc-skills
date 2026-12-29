@@ -1,17 +1,17 @@
 {
-  "total": 84586,
+  "total": 84787,
   "skills": {
     "seo-geo": 62600,
     "reddit": 3600,
     "logo-creator": 3400,
-    "nanobanana": 3000,
+    "nanobanana": 3100,
     "producthunt": 2800,
     "twitter": 2200,
     "domain-hunter": 2000,
     "banner-creator": 1900,
-    "requesthunt": 1800,
+    "requesthunt": 1900,
     "archive": 1200,
-    "add-new-opc-skill": 86
+    "add-new-opc-skill": 87
   },
   "source": "https://skills.sh/resciencelab/opc-skills"
 }
